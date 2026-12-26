@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yjiae 科研工作流配置"
+  short_description: "根据使用者的研究背景和本机环境，预览并合并科研工作流规则与方法库"
+  default_prompt: "用 $yjiae-research-setup 帮我配置科研工作流，先给我离线偏好问卷，核对资料范围与路径，预览所有更改后等我确认。"
